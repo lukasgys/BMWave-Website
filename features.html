@@ -9,14 +9,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="CSS/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-    <script>
-        const hamburger = document.getElementById("hamburger");
-        const navLinks = document.getElementById("navLinks");
-
-        hamburger.addEventListener("click", () => {
-            navLinks.classList.toggle("active");
-        });
-    </script>
 </head>
 <body>
     <nav class="navbar">
@@ -24,7 +16,7 @@
             <div class="nav-content">
                 <div class="logo">
                 <a href="index.html"><img src="images/logo.svg" alt="BMWave"></a></div>
-                <ul class="nav-links">
+                <ul class="nav-links" id="navLinks">
                     <li><a href="features.html">Features</a></li>
                     <li><a href="pricing.html">Pricing</a></li>
                     <li><a href="download.html">Download</a></li>
@@ -48,10 +40,9 @@
         </div>
     </section>
 
-
         <section id="features" class="features">
         <div class="container">
-            <div class="section-header"></div>
+
             <div class="features-grid">
 
                 <div class="feature-card">
@@ -62,7 +53,6 @@
                     <p>Curated playlists designed for every type of drive - from spirited runs to relaxing cruises.</p>
                 </div>
 
-              
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fa-solid fa-download"></i>
@@ -70,7 +60,6 @@
                     <h3>Offline Mode</h3>
                     <p>Download tracks for offline listening during those scenic drives without signal.</p>
                 </div>
-
                 
                 <div class="feature-card">
                     <div class="feature-icon">
@@ -79,7 +68,6 @@
                     <h3>BMW Radio</h3>
                     <p>Exclusive radio stations featuring car culture, racing commentary, and enthusiast content.</p>
                 </div>
-
            
                 <div class="feature-card">
                     <div class="feature-icon">
@@ -88,8 +76,7 @@
                     <h3>Smart Integration</h3>
                     <p>Seamlessly integrates with your BMW's iDrive system for the ultimate experience.</p>
                 </div>
-
-          
+  
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fa-solid fa-people-group"></i>
@@ -97,8 +84,7 @@
                     <h3>BMW Community</h3>
                     <p>Connect with fellow BMW enthusiasts and share your favorite driving soundtracks.</p>
                 </div>
-
-         
+ 
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fa-solid fa-wave-square"></i>
@@ -117,5 +103,14 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const navLinks = document.getElementById("navLinks");
+
+        hamburger.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+        });
+    </script>
 </body>
 </html>

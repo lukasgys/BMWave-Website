@@ -9,14 +9,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="CSS/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-    <script>
-        const hamburger = document.getElementById("hamburger");
-        const navLinks = document.getElementById("navLinks");
-
-        hamburger.addEventListener("click", () => {
-            navLinks.classList.toggle("active");
-        });
-    </script>
 </head>
 <body>
     <nav class="navbar">
@@ -24,7 +16,7 @@
             <div class="nav-content">
                 <div class="logo">
                 <a href="index.html"><img src="images/logo.svg" alt="BMWave"></a></div>
-                <ul class="nav-links">
+                <ul class="nav-links" id="navLinks">
                     <li><a href="features.html">Features</a></li>
                     <li><a href="pricing.html">Pricing</a></li>
                     <li><a href="download.html">Download</a></li>
@@ -210,5 +202,14 @@
             <p class="copyright">© 2025 BMWave. All rights Reserved.</p>
         </div>
     </footer>
+
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const navLinks = document.getElementById("navLinks");
+
+        hamburger.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+        });
+    </script>
 </body>
 </html>

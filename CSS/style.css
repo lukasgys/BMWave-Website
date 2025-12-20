@@ -20,8 +20,9 @@ body {
 .navbar {
     background: linear-gradient(135deg, #5B8EF3 0%, #4A7EE2 100%);
     padding: 20px 0;
-    position: auto;
+    position: relative;
     top: 0;
+    z-index: 10;
 }
 
 .nav-content {
