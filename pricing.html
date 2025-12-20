@@ -7,253 +7,127 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="CSS/pricing.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
 <body>
-
-    <header class="header">
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
                 <a href="index.html"><img src="images/logo.svg" alt="BMWave"></a></div>
+                <ul class="nav-links">
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="download.html">Download</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
             </div>
-            <nav class="navigation">
-                <a href="features.html" class="nav-link">Features</a>
-                <a href="pricing.html" class="nav-link">Pricing</a>
-                <a href="download.html" class="nav-link">Download</a>
-                <a href="about.html" class="nav-link">About</a>
-            </nav>
         </div>
-    </header>
+    </nav>
 
     <section class="hero-section">
-        <div class="hero-content">
-            <h2 class="hero-title">Choose Your Perfect Plan</h2>
-            <p class="hero-description">
-                Select the plan that fits your music needs. All plans include access to our full 
-                library of 50M+ songs. Upgrade, downgrade, or cancel anytime.
+        <div class="hero-container">
+            <h1 class="hero-heading">Powerful Features for Your Journey</h1>
+            <p class="hero-paragraph">
+                Discover all the features that make BMWave the ultimate music streaming platform for BMW enthusiasts. Every feature is designed to enhance your driving experience.
             </p>
         </div>
     </section>
 
-    <section class="pricing-cards">
-        <div class="container-pricing">
-
-            <div class="pricing-card">
-                <div class="card-header">
-                    <h3 class="plan-name">Free</h3>
-                    <div class="price-container">
-                        <span class="price">€0</span>
-                        <span class="price-period">/forever</span>
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="pricing-grid">
+               
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="plan-name gradient-text">Free</h3>
+                        <div class="price-container">
+                            <span class="price gradient-text">€0</span>
+                            <span class="price-period">/forever</span>
+                        </div>
+                        <p class="plan-description">Perfect for casual listeners</p>
                     </div>
-                    <p class="plan-description">Perfect for casual listeners</p>
+                    <ul class="plan-features">
+                        <li>
+                            <i></i>
+                            <span>Ad-supported listening</span>
+                        </li>
+                        <li>
+                            <i></i>
+                            <span>Shuffle play only</span>
+                        </li>
+                        <li>
+                            <i></i>
+                            <span>Standard audio quality</span>
+                        </li>
+                        <li>
+                            <i></i>
+                            <span>Mobile & tablet access</span>
+                        </li>
+                    </ul>
                 </div>
-                <ul class="feature-list">
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0022 7.5006L11.251 21.2518L5.00044 15.0013" stroke="url(#gradient1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient1" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>Ad-supported listening</span>
-                    </li>
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0022 7.50087L11.251 21.2521L5.00044 15.0015" stroke="url(#gradient2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient2" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>Shuffle play only</span>
-                    </li>
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0022 7.50058L11.251 21.2518L5.00044 15.0012" stroke="url(#gradient3)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient3" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>Standard audio quality</span>
-                    </li>
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0022 7.50036L11.251 21.2516L5.00044 15.001" stroke="url(#gradient4)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient4" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>Mobile & tablet access</span>
-                    </li>
-                </ul>
-            </div>
 
-            <div class="pricing-card premium">
-                <div class="badge">Most Popular</div>
-                <div class="card-header">
-                    <h3 class="plan-name">Premium</h3>
-                    <div class="price-container">
-                        <span class="price">€9.99</span>
-                        <span class="price-period">/per month</span>
+        
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="plan-name gradient-text">Premium</h3>
+                        <div class="price-container">
+                            <span class="price gradient-text">€9.99</span>
+                            <span class="price-period">/per month</span>
+                        </div>
+                        <p class="plan-description">The complete music experience</p>
                     </div>
-                    <p class="plan-description">The complete music experience</p>
+                    <ul class="plan-features">
+                        <li>
+                            <i></i>
+                            <span>Ad-free music listening</span>
+                        </li>
+                        <li>
+                            <i></i>
+                            <span>Offline playback</span>
+                        </li>
+                        <li>
+                            <i></i>
+                            <span>High quality audio</span>
+                        </li>
+                        <li>
+                            <i></i>
+                            <span>Unlimited skips</span>
+                        </li>
+                    </ul>
                 </div>
-                <ul class="feature-list">
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0021 7.5006L11.2509 21.2518L5.00039 15.0013" stroke="url(#gradient5)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient5" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>Ad-free music listening</span>
-                    </li>
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0022 7.50087L11.251 21.2521L5.00046 15.0015" stroke="url(#gradient6)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient6" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>Offline playback</span>
-                    </li>
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0022 7.5005L11.251 21.2517L5.00046 15.0012" stroke="url(#gradient7)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient7" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>High quality audio</span>
-                    </li>
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0021 7.50058L11.2509 21.2518L5.00039 15.0012" stroke="url(#gradient8)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient8" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>Unlimited skips</span>
-                    </li>
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0022 7.50036L11.251 21.2516L5.00046 15.001" stroke="url(#gradient9)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient9" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>All devices support</span>
-                    </li>
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0021 7.5005L11.2509 21.2517L5.00039 15.0012" stroke="url(#gradient10)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient10" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>Personal playlists</span>
-                    </li>
-                </ul>
-            </div>
 
-            <div class="pricing-card">
-                <div class="card-header">
-                    <h3 class="plan-name">Family</h3>
-                    <div class="price-container">
-                        <span class="price">€14.99</span>
-                        <span class="price-period">/per month</span>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="plan-name gradient-text">Family</h3>
+                        <div class="price-container">
+                            <span class="price gradient-text">€14.99</span>
+                            <span class="price-period">/per month</span>
+                        </div>
+                        <p class="plan-description">For the whole family</p>
                     </div>
-                    <p class="plan-description">For the whole family</p>
+                    <ul class="plan-features">
+                        <li>
+                            <i></i>
+                            <span>All Premium features</span>
+                        </li>
+                        <li>
+                            <i></i>
+                            <span>Up to 6 accounts</span>
+                        </li>
+                        <li>
+                            <i></i>
+                            <span>Family Mix playlist</span>
+                        </li>
+                        <li>
+                            <i></i>
+                            <span>Parental controls</span>
+                        </li>
+                    </ul>
                 </div>
-                <ul class="feature-list">
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0022 7.5006L11.251 21.2518L5.00044 15.0013" stroke="url(#gradient11)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient11" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>All Premium features</span>
-                    </li>
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0022 7.50087L11.251 21.2521L5.00046 15.0015" stroke="url(#gradient12)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient12" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>Up to 6 accounts</span>
-                    </li>
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0022 7.50058L11.251 21.2518L5.00044 15.0012" stroke="url(#gradient13)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient13" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>Family Mix playlist</span>
-                    </li>
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0022 7.50036L11.251 21.2516L5.00046 15.001" stroke="url(#gradient14)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient14" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>Parental controls</span>
-                    </li>
-                    <li class="feature-item">
-                        <svg class="checkmark" viewBox="0 0 30 30">
-                            <path d="M25.0021 7.50036L11.2509 21.2516L5.00039 15.001" stroke="url(#gradient15)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <defs>
-                                <linearGradient id="gradient15" x1="15" y1="7.5" x2="15" y2="21.25">
-                                    <stop offset="0%" stop-color="#5B8EF3"/>
-                                    <stop offset="100%" stop-color="#4A7EE2"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <span>Individual profiles</span>
-                    </li>
-                </ul>
             </div>
         </div>
     </section>
@@ -282,28 +156,20 @@
                             <td class="table-cell feature-name">Offline Downloads</td>
                             <td class="table-cell">—</td>
                             <td class="table-cell premium-col">
-                                <svg class="table-checkmark" viewBox="0 0 31 31">
-                                    <path d="M25.0218 7.50652L11.2598 21.2685L5.00442 15.013" stroke="#5B8EF3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                                </svg>
+                                <i></i>
                             </td>
                             <td class="table-cell">
-                                <svg class="table-checkmark" viewBox="0 0 31 31">
-                                    <path d="M25.0221 7.50652L11.2601 21.2685L5.00471 15.013" stroke="#5B8EF3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                                </svg>
+                                <i></i>
                             </td>
                         </tr>
                         <tr>
                             <td class="table-cell feature-name">Ad-free Listening</td>
                             <td class="table-cell">—</td>
                             <td class="table-cell premium-col">
-                                <svg class="table-checkmark" viewBox="0 0 31 31">
-                                    <path d="M25.0218 7.50654L11.2598 21.2685L5.00442 15.0131" stroke="#5B8EF3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                                </svg>
+                                <i></i>
                             </td>
                             <td class="table-cell">
-                                <svg class="table-checkmark" viewBox="0 0 31 31">
-                                    <path d="M25.0221 7.50654L11.2601 21.2685L5.00471 15.0131" stroke="#5B8EF3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                                </svg>
+                                <i></i>
                             </td>
                         </tr>
                         <tr>
@@ -317,9 +183,7 @@
                             <td class="table-cell">—</td>
                             <td class="table-cell premium-col">—</td>
                             <td class="table-cell">
-                                <svg class="table-checkmark" viewBox="0 0 31 31">
-                                    <path d="M25.0221 7.50651L11.2601 21.2685L5.00471 15.013" stroke="#5B8EF3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                                </svg>
+                                <i></i>
                             </td>
                         </tr>
                     </tbody>

@@ -7,142 +7,101 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="CSS/features.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
+    <nav class="navbar">
         <div class="container">
-            <div class="logo-section">
-                <div class="logo-image">
-                    <svg viewBox="0 0 60 60" fill="none">
-                        <circle cx="30" cy="30" r="28" fill="white"/>
-                        <path d="M15 30 L30 15 L45 30 Z" fill="#5b8ef3"/>
-                    </svg>
-                </div>
-                <h1 class="logo-text">
+            <div class="nav-content">
+                <div class="logo">
                 <a href="index.html"><img src="images/logo.svg" alt="BMWave"></a></div>
-
+                <ul class="nav-links">
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="download.html">Download</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
             </div>
-            <nav class="navigation">
-                <a href="features.html" class="nav-link">Features</a>
-                <a href="pricing.html" class="nav-link">Pricing</a>
-                <a href="download.html" class="nav-link">Download</a>
-                <a href="about.html" class="nav-link">About</a>
-            </nav>
         </div>
-    </header>
+    </nav>
 
-    <!-- Hero Section -->
     <section class="hero-section">
         <div class="hero-container">
-            <h1 class="hero-title">Powerful Features for Your Journey</h1>
-            <p class="hero-description">
+            <h1 class="hero-heading">Powerful Features for Your Journey</h1>
+            <p class="hero-paragraph">
                 Discover all the features that make BMWave the ultimate music streaming platform for BMW enthusiasts. Every feature is designed to enhance your driving experience.
             </p>
         </div>
     </section>
 
-    <!-- Features Grid -->
-    <section class="features-section">
-        <div class="features-grid">
-            <!-- Feature 1 -->
-            <div class="feature-card">
-                <div class="feature-icon">
-                    <svg viewBox="0 0 42 42" fill="none">
-                        <path d="M7 21L14 14L21 21L35 7" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path d="M7 35L14 28L21 35L35 21" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-                        <circle cx="21" cy="21" r="18" stroke="white" stroke-width="3.5"/>
-                    </svg>
-                </div>
-                <h3 class="feature-title">Driving Playlists</h3>
-                <p class="feature-description">
-                    Curated playlists designed for every type of drive - from spirited runs to relaxing cruises.
-                </p>
-            </div>
 
-            <!-- Feature 2 -->
-            <div class="feature-card">
-                <div class="feature-icon">
-                    <svg viewBox="0 0 42 42" fill="none">
-                        <path d="M21 26.25V5.25" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path d="M10.5 15.75L21 26.25L31.5 15.75" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path d="M7 31.5H35" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                </div>
-                <h3 class="feature-title">Offline Mode</h3>
-                <p class="feature-description">
-                    Download tracks for offline listening during those scenic drives without signal.
-                </p>
-            </div>
+        <section id="features" class="features">
+        <div class="container">
+            <div class="section-header"></div>
+            <div class="features-grid">
 
-            <!-- Feature 3 -->
-            <div class="feature-card">
-                <div class="feature-icon">
-                    <svg viewBox="0 0 42 42" fill="none">
-                        <circle cx="21" cy="21" r="3.5" stroke="white" stroke-width="3.5"/>
-                        <path d="M21 7C13 7 7 13 7 21C7 29 13 35 21 35C29 35 35 29 35 21C35 13 29 7 21 7Z" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
-                        <path d="M21 14C17.5 14 14 17.5 14 21C14 24.5 17.5 28 21 28C24.5 28 28 24.5 28 21C28 17.5 24.5 14 21 14Z" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
-                        <line x1="26" y1="16" x2="31" y2="11" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
-                        <line x1="16" y1="16" x2="11" y2="11" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
-                    </svg>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-music"></i>
+                    </div>
+                    <h3>Driving Playlists</h3>
+                    <p>Curated playlists designed for every type of drive - from spirited runs to relaxing cruises.</p>
                 </div>
-                <h3 class="feature-title">BMW Radio</h3>
-                <p class="feature-description">
-                    Exclusive radio stations featuring car culture, racing commentary, and enthusiast content.
-                </p>
-            </div>
 
-            <!-- Feature 4 -->
-            <div class="feature-card">
-                <div class="feature-icon">
-                    <svg viewBox="0 0 42 42" fill="none">
-                        <rect x="7" y="14" width="28" height="21" rx="2" stroke="white" stroke-width="3.5"/>
-                        <line x1="35" y1="3.5" x2="35" y2="10.5" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
-                        <line x1="38.5" y1="7" x2="31.5" y2="7" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
-                        <circle cx="21" cy="24.5" r="3.5" stroke="white" stroke-width="3.5"/>
-                    </svg>
+              
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-download"></i>
+                    </div>
+                    <h3>Offline Mode</h3>
+                    <p>Download tracks for offline listening during those scenic drives without signal.</p>
                 </div>
-                <h3 class="feature-title">Smart Integration</h3>
-                <p class="feature-description">
-                    Seamlessly integrates with your BMW's iDrive system for the ultimate experience.
-                </p>
-            </div>
 
-            <!-- Feature 5 -->
-            <div class="feature-card">
-                <div class="feature-icon">
-                    <svg viewBox="0 0 42 42" fill="none">
-                        <circle cx="14" cy="14" r="7" stroke="white" stroke-width="3.5"/>
-                        <circle cx="28" cy="28" r="7" stroke="white" stroke-width="3.5"/>
-                        <line x1="19" y1="19" x2="23" y2="23" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
-                    </svg>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-radio"></i>
+                    </div>
+                    <h3>BMW Radio</h3>
+                    <p>Exclusive radio stations featuring car culture, racing commentary, and enthusiast content.</p>
                 </div>
-                <h3 class="feature-title">BMW Community</h3>
-                <p class="feature-description">
-                    Connect with fellow BMW enthusiasts and share your favorite driving soundtracks.
-                </p>
-            </div>
 
-            <!-- Feature 6 -->
-            <div class="feature-card">
-                <div class="feature-icon">
-                    <svg viewBox="0 0 42 42" fill="none">
-                        <path d="M21 7L24.5 17.5H35L26.25 24.5L29.75 35L21 28L12.25 35L15.75 24.5L7 17.5H17.5L21 7Z" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
-                    </svg>
+           
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h3>Smart Integration</h3>
+                    <p>Seamlessly integrates with your BMW's iDrive system for the ultimate experience.</p>
                 </div>
-                <h3 class="feature-title">Event Soundtracks</h3>
-                <p class="feature-description">
-                    Special playlists for BMW events, track days, and car meets around the world.
-                </p>
+
+          
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <h3>BMW Community</h3>
+                    <p>Connect with fellow BMW enthusiasts and share your favorite driving soundtracks.</p>
+                </div>
+
+         
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-user-group"></i>
+                    </div>
+                    <h3>Event Soundtracks</h3>
+                    <p>Special playlists for BMW events, track days, and car meets around the world.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
-        <div class="footer-container">
-            <p class="footer-text">&copy; 2025 BMWave. All rights Reserved.</p>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 BMWave. All rights Reserved.</p>
+            </div>
         </div>
     </footer>
 </body>
