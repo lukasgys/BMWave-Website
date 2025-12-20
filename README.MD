@@ -8,9 +8,9 @@
 ---
 ## 2. HTML
 - [✅] Gebruik ik **semantische tags** (header, nav, main, section, footer)?
-- [ ] Heb ik een **titel** en **meta-tags** in `<head>` (charset, viewport)?
+- [✅] Heb ik een **titel** en **meta-tags** in `<head>` (charset, viewport)?
 - [✅] Zijn alle links in de **navigatie** correct en werken ze?
-- [ ] Heb ik **alt-teksten** toegevoegd aan alle afbeeldingen?
+- [✅] Heb ik **alt-teksten** toegevoegd aan alle afbeeldingen?
 - [ ] Is mijn HTML **gevalideerd via [W3C Validator] https://validator.w3.org/aat
 alle styling in **style.css** (geen inline CSS)?
 - [✅] Volg ik mijn **Figma-ontwerp** qua kleuren en typografie?
@@ -18,7 +18,7 @@ alle styling in **style.css** (geen inline CSS)?
 - [✅] Heb ik **hover-effecten** op knoppen of menu-items?
 ---
 ## 4. Responsiviteit
-- [ ] Gebruik ik **flexbox** of **CSS grid** voor layout?
+- [✅] Gebruik ik **flexbox** of **CSS grid** voor layout?
 - [✅] Heb ik minimaal **één media query** voor mobiele weergave?
 - [✅] Werkt mijn site goed op **desktop én mobiel**?
 ---
