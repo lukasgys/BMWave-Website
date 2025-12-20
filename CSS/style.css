@@ -717,7 +717,7 @@ body {
 
     .pricing-card {
         max-width: 312px;
-        margin: 0 auto;
+        margin: 0 16;
     }
 
     .logo {
