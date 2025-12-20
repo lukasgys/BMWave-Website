@@ -715,6 +715,11 @@ body {
 
 @media (max-width: 360px) {
 
+    .pricing-card {
+        max-width: 312px;
+        margin: 0 auto;
+    }
+
     .logo {
         font-size: 18px;
     }
@@ -789,4 +794,5 @@ body {
     .footer-content p {
         font-size: 14px;
     }
+
 }

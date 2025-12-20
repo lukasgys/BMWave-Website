@@ -11,7 +11,7 @@
 - [✅] Heb ik een **titel** en **meta-tags** in `<head>` (charset, viewport)?
 - [✅] Zijn alle links in de **navigatie** correct en werken ze?
 - [✅] Heb ik **alt-teksten** toegevoegd aan alle afbeeldingen?
-- [ ] Is mijn HTML **gevalideerd via [W3C Validator] https://validator.w3.org/aat
+- [✅] Is mijn HTML **gevalideerd via [W3C Validator] https://validator.w3.org/aat
 alle styling in **style.css** (geen inline CSS)?
 - [✅] Volg ik mijn **Figma-ontwerp** qua kleuren en typografie?
 - [✅] Gebruik ik **Google Fonts** (indien nodig)?
@@ -27,7 +27,7 @@ alle styling in **style.css** (geen inline CSS)?
 - [✅] Heb ik correcte **bestandsnamen** (geen spaties, kleine letters)?
 ---
 ## 6. Eindcontrole
-- [ ] Werkt alles in **Chrome, Firefox en Edge/Safari**?
+- [✅] Werkt alles in **Chrome, Firefox en Edge/Safari**?
 ## 7. Uploaden
 - [✅] Heb ik mijn bestanden geüpload naar **GitHub Pages**?
 - [ ] Heb ik de link naar mijn website gedeeld met mijn docent?
