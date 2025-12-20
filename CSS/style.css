@@ -163,12 +163,11 @@ body {
 
 .features {
     background: #fff;
-    padding: 120px 0;
+    padding: 80px 0;
 }
 
 .section-header {
     text-align: center;
-    margin-bottom: 80px;
 }
 
 .section-header h2 {
@@ -235,7 +234,7 @@ body {
 
 .pricing {
     background: linear-gradient(135deg, #5B8EF3 0%, #4A7EE2 100%);
-    padding: 120px 0;
+    padding: 80px 0;
 }
 
 .pricing .section-header h2,
@@ -247,7 +246,6 @@ body {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 40px;
-    margin-top: 60px;
 }
 
 .pricing-card {
@@ -480,8 +478,10 @@ body {
 
 .section-mission {
     background: white;
-    padding: 131px 324px;
-    min-height: 585px;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    padding-left: 180px;
+    padding-right: 180px;
 }
 
 .container-mission {
