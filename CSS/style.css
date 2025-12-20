@@ -93,7 +93,7 @@ body {
 .hero-container {
     max-width: 1537px;
     margin: 0 auto;
-    padding: 0 95px;
+    padding: 0 40px;
     text-align: center;
 }
 
@@ -168,6 +168,7 @@ body {
 
 .section-header {
     text-align: center;
+    margin-bottom: 20px;
 }
 
 .section-header h2 {
@@ -674,7 +675,7 @@ body {
     }
 
     .section-mission {
-        padding: 80px 24px;
+        padding: 0 24px;
     }
 
     .heading-mission {
@@ -696,6 +697,14 @@ body {
     }
 
     .cta-content > p {
+        font-size: 20px;
+    }
+
+    .hero-heading {
+        font-size: 22px;
+    }
+
+    .hero-paragraph {
         font-size: 20px;
     }
 
@@ -761,6 +770,14 @@ body {
 
     .heading-mission {
         font-size: 22px;
+    }
+
+    .hero-heading {
+        font-size: 18px;
+    }
+
+    .hero-paragraph {
+        font-size: 16px;
     }
 
     .paragraph-mission,
