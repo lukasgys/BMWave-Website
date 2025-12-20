@@ -1,4 +1,3 @@
-/* Reset & Base Styles */
 * {
     margin: 0;
     padding: 0;
@@ -18,7 +17,6 @@ body {
     padding: 0 40px;
 }
 
-/* Navigation */
 .navbar {
     background: linear-gradient(135deg, #5B8EF3 0%, #4A7EE2 100%);
     padding: 20px 0;
@@ -157,13 +155,11 @@ body {
     color: #666;
 }
 
-/* Phone Mockup */
 .hero-image {
     display: flex;
     padding-left: 100px;
 }
 
-/* Features Section */
 .features {
     background: #fff;
     padding: 120px 0;
@@ -236,7 +232,6 @@ body {
     color: #333;
 }
 
-/* Pricing Section */
 .pricing {
     background: linear-gradient(135deg, #5B8EF3 0%, #4A7EE2 100%);
     padding: 120px 0;
@@ -430,7 +425,6 @@ body {
     display: inline-block;
 }
 
-/* Download CTA */
 .download-cta {
     background: linear-gradient(135deg, #5B8EF3 0%, #4A7EE2 100%);
     padding: 120px 0;
@@ -537,108 +531,244 @@ body {
 }
 
 /* Responsive Design */
-@media (max-width: 1024px) {
-    .hero h1 {
-        font-size: 60px;
-    }
-    
-    .hero-description {
-        font-size: 20px;
-    }
-    
-    .features-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-    
-    .pricing-grid {
-        grid-template-columns: 1fr;
-        max-width: 500px;
-        margin: 60px auto 0;
-    }
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
 }
 
 @media (max-width: 768px) {
-    .hero-content {
-        grid-template-columns: 1fr;
-        gap: 60px;
+
+    .hamburger {
+        display: flex;
     }
-    
-    .hero h1 {
-        font-size: 48px;
-    }
-    
-    .hero-description {
-        font-size: 18px;
-    }
-    
-    .hero-stats {
-        gap: 30px;
-    }
-    
-    .stat-number {
-        font-size: 28px;
-    }
-    
-    .phone-frame {
-        width: 280px;
-        height: 570px;
-    }
-    
-    .features-grid {
-        grid-template-columns: 1fr;
-    }
-    
-    .feature-card {
-        padding: 36px;
-    }
-    
-    .feature-card h3,
-    .feature-card p {
-        font-size: 20px;
-    }
-    
-    .section-header h2 {
-        font-size: 36px;
-    }
-    
-    .section-header p {
-        font-size: 18px;
-    }
-    
+
     .nav-links {
-        gap: 20px;
-    }
-    
-    .app-buttons {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: linear-gradient(135deg, #5B8EF3 0%, #4A7EE2 100%);
         flex-direction: column;
         align-items: center;
+        gap: 32px;
+        padding: 40px 0;
+
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
     }
 }
 
-@media (max-width: 480px) {
+
+.hamburger span {
+    width: 28px;
+    height: 3px;
+    background: white;
+    border-radius: 2px;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+
     .container {
-        padding: 0 20px;
+        padding: 0 24px;
     }
-    
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: linear-gradient(135deg, #5B8EF3 0%, #4A7EE2 100%);
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        padding: 40px 0;
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
     .hero {
-        padding: 60px 0;
+        padding: 80px 0;
     }
-    
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
     .hero h1 {
-        font-size: 36px;
+        font-size: 48px;
     }
-    
-    .features,
-    .pricing,
+
+    .hero-description {
+        font-size: 18px;
+    }
+
+    .hero-stats {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .hero-image {
+        display: none;
+    }
+
+    .features {
+        padding: 80px 0;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        padding: 32px;
+    }
+
+    .pricing {
+        padding: 80px 0;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .comparison-section {
+        padding: 60px 20px;
+    }
+
+    .table-wrapper {
+        overflow-x: auto;
+    }
+
+    .comparison-table {
+        min-width: 700px;
+    }
+
+    .section-mission {
+        padding: 80px 24px;
+    }
+
+    .heading-mission {
+        font-size: 26px;
+        margin-bottom: 40px;
+    }
+
+    .paragraph-mission,
+    .paragraph-mission-detail {
+        font-size: 20px;
+    }
+
     .download-cta {
         padding: 80px 0;
     }
-    
-    .nav-links {
-        display: none;
+
+    .cta-content h2 {
+        font-size: 32px;
     }
-    
-    .logo {
+
+    .cta-content > p {
         font-size: 20px;
+    }
+
+    .app-buttons {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .stat-number {
+        font-size: 24px;
+    }
+
+    .stat-label {
+        font-size: 14px;
+    }
+
+    .section-header h2 {
+        font-size: 28px;
+    }
+
+    .section-header p {
+        font-size: 16px;
+    }
+
+    .feature-card h3 {
+        font-size: 20px;
+    }
+
+    .feature-card p {
+        font-size: 16px;
+    }
+
+    .price {
+        font-size: 36px;
+    }
+
+    .price-period {
+        font-size: 16px;
+    }
+
+    .plan-features li {
+        font-size: 16px;
+    }
+
+    .heading-mission {
+        font-size: 22px;
+    }
+
+    .paragraph-mission,
+    .paragraph-mission-detail {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .footer-content p {
+        font-size: 14px;
     }
 }
