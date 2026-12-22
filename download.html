@@ -1,122 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BMWave - Download</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="CSS/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download, BMWave</title>
+  <meta name="description" content="BMWave on your phone, computer, car, TV, watch and tablet.">
+  <meta name="theme-color" content="#0a44a8">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-content">
-                <div class="logo">
-                <a href="index.html"><img src="images/logo.svg" alt="BMWave"></a></div>
-                <ul class="nav-links" id="navLinks">
-                    <li><a href="features.html">Features</a></li>
-                    <li><a href="pricing.html">Pricing</a></li>
-                    <li><a href="download.html">Download</a></li>
-                    <li><a href="about.html">About</a></li>
-                </ul>
-                <div class="hamburger" id="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
-        </div>
-    </nav>
-
-        <section class="hero-section">
-            <div class="hero-container">
-                <h1 class="hero-heading">Download BMWave</h1>
-                <p class="hero-paragraph">
-                    Take your music everywhere. BMWave is available on all your favorite devices. 
-                    Download now and get 3 months of Premium free.
-                </p>
-            </div>
-        </section>
-
-        <section id="features" class="features">
-        <div class="container">
-            <div class="section-header"></div>
-            <div class="features-grid">
-
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fa-solid fa-mobile"></i>
-                    </div>
-                    <h3>Mobile Apps <br> Available for iOS and Android devices</h3>
-                    <p>iOS App Store <br> Google Play Store</p>
-                </div>
-
-              
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fa-solid fa-desktop"></i>
-                    </div>
-                    <h3>Desktop Apps <br> Native apps for Windows and macOS</h3>
-                    <p>Windows 10/11 <br> macOS 11+ <br> Linux</p>
-                </div>
-
-                
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fa-solid fa-car"></i>
-                    </div>
-                    <h3>Car Integration <br> Seamless integration with your BMW</h3>
-                    <p>BMW iDrive <br> Apple CarPlay <br> Android Auto</p>
-                </div>
-
-           
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fa-solid fa-tv"></i>
-                    </div>
-                    <h3>Smart TV <br> Stream on the big screen</h3>
-                    <p>Apple TV <br> Android TV <br> Samsung TV</p>
-                </div>
-
-          
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fa-solid fa-clock"></i>
-                    </div>
-                    <h3>Wearables <br> Control music from your wrist</h3>
-                    <p>Samsung Watch <br> Wear OS</p>
-                </div>
-
-         
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fa-solid fa-tablet"></i>
-                    </div>
-                    <h3>Tablets <br> Optimized tablet experience</h3>
-                    <p>iPad <br> Android Tablets</p>
-                </div>
-            </div>
-        </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="BMWave home" width="230" height="60"></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" data-menu>Menu</button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="download.html" aria-current="page">Download</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>Download BMWave</h1>
+        <p>Take your music everywhere. BMWave is available on all your favorite devices. Download now and get 3 months of Premium free.</p>
+      </div>
     </section>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2025 BMWave. All rights Reserved.</p>
-            </div>
+    <section class="wrap block">
+      <div class="notice">
+        <div>
+          <h2>Listen first</h2>
+          <p>This is a concept, so the apps are not in the stores. The player on the home page does work, right in your browser.</p>
         </div>
-    </footer>
-
-    <script>
-        const hamburger = document.getElementById("hamburger");
-        const navLinks = document.getElementById("navLinks");
-
-        hamburger.addEventListener("click", () => {
-            navLinks.classList.toggle("active");
-        });
-    </script>
+        <a class="btn" href="index.html#player">Open the player</a>
+      </div>
+      <ul class="devices">
+        <li>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M11 18.500h2"/></svg>
+          <h2>Mobile apps</h2>
+          <p>For iOS and Android devices</p>
+          <ul><li>iOS App Store</li><li>Google Play Store</li></ul>
+        </li>
+        <li>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="4" width="19" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+          <h2>Desktop apps</h2>
+          <p>Native apps for your computer</p>
+          <ul><li>Windows 10 and 11</li><li>macOS 11 and later</li><li>Linux</li></ul>
+        </li>
+        <li>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4l2.500-6h13L21 12v4zM3 12h18M5 16v3m14-3v3"/><circle cx="7" cy="14" r=".6"/><circle cx="17" cy="14" r=".6"/></svg>
+          <h2>Car integration</h2>
+          <p>Seamless integration with your BMW</p>
+          <ul><li>BMW iDrive</li><li>Apple CarPlay</li><li>Android Auto</li></ul>
+        </li>
+        <li>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="6" width="19" height="13" rx="2"/><path d="m8 2.500 4 3.500 4-3.500"/></svg>
+          <h2>Smart TV</h2>
+          <p>Stream on the big screen</p>
+          <ul><li>Apple TV</li><li>Android TV</li><li>Samsung TV</li></ul>
+        </li>
+        <li>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M12 9v3l2 1.500M9 6.500 9.500 2h5l.5 4.500m-6 11 .5 4.500h5l.5-4.500"/></svg>
+          <h2>Wearables</h2>
+          <p>Control music from your wrist</p>
+          <ul><li>Samsung Watch</li><li>Wear OS</li></ul>
+        </li>
+        <li>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.500" y="2.500" width="15" height="19" rx="2.500"/><path d="M11 18.500h2"/></svg>
+          <h2>Tablets</h2>
+          <p>Optimized tablet experience</p>
+          <ul><li>iPad</li><li>Android tablets</li></ul>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>BMWave is a school project by Lukas Gys. It is not a real service and has no connection with BMW.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
 </body>
 </html>

@@ -1,215 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BMWave - Pricing</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="CSS/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing, BMWave</title>
+  <meta name="description" content="Compare the Free, Premium and Family plans of BMWave.">
+  <meta name="theme-color" content="#0a44a8">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-content">
-                <div class="logo">
-                <a href="index.html"><img src="images/logo.svg" alt="BMWave"></a></div>
-                <ul class="nav-links" id="navLinks">
-                    <li><a href="features.html">Features</a></li>
-                    <li><a href="pricing.html">Pricing</a></li>
-                    <li><a href="download.html">Download</a></li>
-                    <li><a href="about.html">About</a></li>
-                </ul>
-                <div class="hamburger" id="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
-        </div>
-    </nav>
-
-    <section class="hero-section">
-        <div class="hero-container">
-            <h1 class="hero-heading">Powerful Features for Your Journey</h1>
-            <p class="hero-paragraph">
-                Discover all the features that make BMWave the ultimate music streaming platform for BMW enthusiasts. Every feature is designed to enhance your driving experience.
-            </p>
-        </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="BMWave home" width="230" height="60"></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" data-menu>Menu</button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html" aria-current="page">Pricing</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>Choose your plan</h1>
+        <p>Select the perfect plan for your music needs. Cancel anytime.</p>
+      </div>
     </section>
-
-    <section id="pricing" class="pricing">
-        <div class="container">
-            <div class="pricing-grid">
-               
-                <div class="pricing-card">
-                    <div class="pricing-header">
-                        <h3 class="plan-name gradient-text">Free</h3>
-                        <div class="price-container">
-                            <span class="price gradient-text">€0</span>
-                            <span class="price-period">/forever</span>
-                        </div>
-                        <p class="plan-description">Perfect for casual listeners</p>
-                    </div>
-                    <ul class="plan-features">
-                        <li>
-                            <i></i>
-                            <span>Ad-supported listening</span>
-                        </li>
-                        <li>
-                            <i></i>
-                            <span>Shuffle play only</span>
-                        </li>
-                        <li>
-                            <i></i>
-                            <span>Standard audio quality</span>
-                        </li>
-                        <li>
-                            <i></i>
-                            <span>Mobile & tablet access</span>
-                        </li>
-                    </ul>
-                </div>
-
-        
-                <div class="pricing-card featured">
-                    <div class="featured-badge">Most Popular</div>
-                    <div class="pricing-header">
-                        <h3 class="plan-name gradient-text">Premium</h3>
-                        <div class="price-container">
-                            <span class="price gradient-text">€9.99</span>
-                            <span class="price-period">/per month</span>
-                        </div>
-                        <p class="plan-description">The complete music experience</p>
-                    </div>
-                    <ul class="plan-features">
-                        <li>
-                            <i></i>
-                            <span>Ad-free music listening</span>
-                        </li>
-                        <li>
-                            <i></i>
-                            <span>Offline playback</span>
-                        </li>
-                        <li>
-                            <i></i>
-                            <span>High quality audio</span>
-                        </li>
-                        <li>
-                            <i></i>
-                            <span>Unlimited skips</span>
-                        </li>
-                    </ul>
-                </div>
-
-
-                <div class="pricing-card">
-                    <div class="pricing-header">
-                        <h3 class="plan-name gradient-text">Family</h3>
-                        <div class="price-container">
-                            <span class="price gradient-text">€14.99</span>
-                            <span class="price-period">/per month</span>
-                        </div>
-                        <p class="plan-description">For the whole family</p>
-                    </div>
-                    <ul class="plan-features">
-                        <li>
-                            <i></i>
-                            <span>All Premium features</span>
-                        </li>
-                        <li>
-                            <i></i>
-                            <span>Up to 6 accounts</span>
-                        </li>
-                        <li>
-                            <i></i>
-                            <span>Family Mix playlist</span>
-                        </li>
-                        <li>
-                            <i></i>
-                            <span>Parental controls</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+    <section class="wrap block">
+      <ul class="plans">
+        <li class="plan">
+          <h2>Free</h2>
+          <p class="price">€0 <small>forever</small></p>
+          <p>Perfect for casual listeners</p>
+          <ul class="checks">
+            <li>Ad-supported listening</li>
+            <li>Shuffle play only</li>
+            <li>Standard audio quality</li>
+            <li>Mobile and tablet access</li>
+          </ul>
+          <a class="btn btn-line" href="download.html">Start for free</a>
+        </li>
+        <li class="plan plan-main">
+          <h2>Premium<span>Most popular</span></h2>
+          <p class="price">€9.99 <small>per month</small></p>
+          <p>The complete music experience</p>
+          <ul class="checks">
+            <li>Ad-free music listening</li>
+            <li>Offline playback</li>
+            <li>High quality audio</li>
+            <li>Unlimited skips</li>
+          </ul>
+          <a class="btn" href="download.html">Get Premium</a>
+        </li>
+        <li class="plan">
+          <h2>Family</h2>
+          <p class="price">€14.99 <small>per month</small></p>
+          <p>For the whole family</p>
+          <ul class="checks">
+            <li>All Premium features</li>
+            <li>Up to 6 accounts</li>
+            <li>Family Mix playlist</li>
+            <li>Parental controls</li>
+          </ul>
+          <a class="btn btn-line" href="download.html">Get Family</a>
+        </li>
+      </ul>
     </section>
-
-    <section class="comparison-section">
-        <div class="container-comparison">
-            <h2 class="comparison-title">Compare All Plans</h2>
-            <div class="table-wrapper">
-                <table class="comparison-table">
-                    <thead>
-                        <tr>
-                            <th class="table-header-cell">Feature</th>
-                            <th class="table-header-cell">Free</th>
-                            <th class="table-header-cell premium-col">Premium</th>
-                            <th class="table-header-cell">Family</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td class="table-cell feature-name">Audio Quality</td>
-                            <td class="table-cell">128kbps</td>
-                            <td class="table-cell premium-col"><strong>320kbps</strong></td>
-                            <td class="table-cell">320kbps</td>
-                        </tr>
-                        <tr>
-                            <td class="table-cell feature-name">Offline Downloads</td>
-                            <td class="table-cell">—</td>
-                            <td class="table-cell premium-col">
-                                <i></i>
-                            </td>
-                            <td class="table-cell">
-                                <i></i>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td class="table-cell feature-name">Ad-free Listening</td>
-                            <td class="table-cell">—</td>
-                            <td class="table-cell premium-col">
-                                <i></i>
-                            </td>
-                            <td class="table-cell">
-                                <i></i>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td class="table-cell feature-name">Number of Accounts</td>
-                            <td class="table-cell">1</td>
-                            <td class="table-cell premium-col"><strong>1</strong></td>
-                            <td class="table-cell">6</td>
-                        </tr>
-                        <tr>
-                            <td class="table-cell feature-name">Parental Controls</td>
-                            <td class="table-cell">—</td>
-                            <td class="table-cell premium-col">—</td>
-                            <td class="table-cell">
-                                <i></i>
-                            </td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
+    <section class="tint">
+      <div class="wrap block">
+        <h2 id="compare">Compare all plans</h2>
+        <div class="table" role="region" aria-labelledby="compare" tabindex="0">
+          <table>
+            <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Premium</th><th scope="col">Family</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Audio quality</th><td>128 kbps</td><td>320 kbps</td><td>320 kbps</td></tr>
+              <tr><th scope="row">Offline downloads</th><td><span class="no">No</span></td><td><svg class="yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></td><td><svg class="yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></td></tr>
+              <tr><th scope="row">Ad-free listening</th><td><span class="no">No</span></td><td><svg class="yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></td><td><svg class="yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></td></tr>
+              <tr><th scope="row">Number of accounts</th><td>1</td><td>1</td><td>6</td></tr>
+              <tr><th scope="row">Parental controls</th><td><span class="no">No</span></td><td><span class="no">No</span></td><td><svg class="yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></td></tr>
+            </tbody>
+          </table>
         </div>
+      </div>
     </section>
-
-    <footer class="footer">
-        <div class="footer-content">
-            <p class="copyright">© 2025 BMWave. All rights Reserved.</p>
-        </div>
-    </footer>
-
-    <script>
-        const hamburger = document.getElementById("hamburger");
-        const navLinks = document.getElementById("navLinks");
-
-        hamburger.addEventListener("click", () => {
-            navLinks.classList.toggle("active");
-        });
-    </script>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>BMWave is a school project by Lukas Gys. It is not a real service and has no connection with BMW.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
 </body>
 </html>

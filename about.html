@@ -1,72 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BMWave - About</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="CSS/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About BMWave</title>
+  <meta name="description" content="BMWave is on a mission to transform the driving experience through music.">
+  <meta name="theme-color" content="#0a44a8">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-content">
-                <div class="logo">
-                <a href="index.html"><img src="images/logo.svg" alt="BMWave"></a></div>
-                <ul class="nav-links" id="navLinks">
-                    <li><a href="features.html">Features</a></li>
-                    <li><a href="pricing.html">Pricing</a></li>
-                    <li><a href="download.html">Download</a></li>
-                    <li><a href="about.html">About</a></li>
-                </ul>
-                <div class="hamburger" id="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
-        </div>
-    </nav>
-
-    <main class="about-page">
-
-        <section class="hero-section">
-            <div class="hero-container">
-                <h2 class="hero-heading">About BMWave</h2>
-                <p class="hero-paragraph">
-                    We're on a mission to transform the driving experience through music.
-                    BMWave brings together automotive excellence and musical passion.
-                </p>
-            </div>
-        </section>
-
-        <section class="section-mission">
-            <div class="container-mission">
-                <h2 class="heading-mission">Our Mission</h2>
-                <p class="paragraph-mission">
-                    At BMWave, we believe that every journey deserves the perfect soundtrack. Our mission is to create the world's best music streaming experience specifically designed for BMW enthusiasts and drivers who demand excellence.
-                </p>
-                <p class="paragraph-mission-detail">
-                    We combine cutting-edge audio technology with seamless automotive integration to deliver an unparalleled listening experience. Whether you're commuting to work or embarking on a cross-country road trip, BMWave ensures your favorite music is always at your fingertips.
-                </p>
-            </div>
-        </section>
-
-    </main>
-
-    <footer class="footer">
-        <div class="footer-content">
-            <p class="copyright">© 2025 BMWave. All rights Reserved.</p>
-        </div>
-    </footer>
-
-    <script>
-        const hamburger = document.getElementById("hamburger");
-        const navLinks = document.getElementById("navLinks");
-
-        hamburger.addEventListener("click", () => {
-            navLinks.classList.toggle("active");
-        });
-    </script>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="BMWave home" width="230" height="60"></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" data-menu>Menu</button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>About BMWave</h1>
+        <p>We're on a mission to transform the driving experience through music. BMWave brings together automotive excellence and musical passion.</p>
+      </div>
+    </section>
+    <section class="wrap block mission">
+      <img src="images/phone.webp" alt="Phone with the BMWave logo on the screen" width="854" height="1566">
+      <div>
+        <h2>Our mission</h2>
+        <p class="big">At BMWave, we believe that every journey deserves the perfect soundtrack. Our mission is to create the world's best music streaming experience specifically designed for BMW enthusiasts and drivers who demand excellence.</p>
+        <p>We combine cutting-edge audio technology with seamless automotive integration to deliver an unparalleled listening experience. Whether you're commuting to work or embarking on a cross-country road trip, BMWave ensures your favorite music is always at your fingertips.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>BMWave is a school project by Lukas Gys. It is not a real service and has no connection with BMW.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
 </body>
 </html>
