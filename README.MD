@@ -6,7 +6,7 @@ Schoolproject. BMWave is geen echte dienst en heeft geen band met BMW.
 
 ![Startscherm van BMWave](docs/desktop.webp)
 
-- **Live:** https://r1075032.github.io/BMWave-Website/
+- **Live:** https://lukasgys.github.io/BMWave-Website/
 - **Eerste ontwerp in Figma:** [origineel bestand](https://www.figma.com/design/eIypzZ45JI48xGQf0rnoHa)
 - **Wireframes en nieuwe iteratie:** [Figma-pagina](https://www.figma.com/design/humpluMSmWidmJHkqiQh7j?node-id=5-113)
 - **Presentatie:** [Figma Slides](https://www.figma.com/slides/pGMprpRCAy1x8rZMBgTjD9)
@@ -29,4 +29,4 @@ Open `index.html` in een browser. Er is geen installatie nodig.
 - Montserrat, zoals in het Figma-ontwerp.
 - Een nieuwe mobiele versie met menu.
 
-De vorige versie staat onder de tag [`v1-origineel`](https://github.com/r1075032/BMWave-Website/tree/v1-origineel).
+De vorige versie staat onder de tag [`v1-origineel`](https://github.com/lukasgys/BMWave-Website/tree/v1-origineel).
